@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 My Blog System
 
 A simple blog system built with PHP and MySQL for learning purposes.
@@ -143,3 +144,6 @@ Free to use for learning purposes.
 ---
 
 ⭐ If this helped you learn PHP & MySQL, consider giving it a star!
+=======
+# my_blog
+>>>>>>> 1aba6dbe4217ea45b3610aee1f2938f8d27e5720
